@@ -1,3 +1,8 @@
+---
+origin_lane: qompassai
+content_label: sfw
+---
+
 # Wave-1 tail bundle (Decision 7e) — 2026-10-17
 
 govulncheck installed on primo (golang.org/x/vuln v1.9.0,
